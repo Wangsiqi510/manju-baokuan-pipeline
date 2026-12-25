@@ -1,17 +1,60 @@
-# 漫剧爆款流水线（VIRAL PIPELINE）
+<div align="center">
 
-一个本地运行的漫剧 / 短剧创作工作台：**找爆款 → 拆爆款 → 账号定位 → 写脚本 → 监测复盘**，把爆款拆解、选题定位和脚本文案流程放进一个桌面软件。
+<a href="https://aka.doubaocdn.com/s/ymfiRlU6No">
+  <img src="https://aka.doubaocdn.com/s/GNbkwuApfA" alt="漫剧爆款流水线 · VIRAL PIPELINE" width="880">
+</a>
 
-> 当前版本：**v1.0** ｜ 系统要求：Windows 10 / 11（64 位）
+<h1>漫剧爆款流水线 · VIRAL PIPELINE</h1>
+
+<p><b>洞察爆款 · 提炼规律 · 驱动创作</b><br>让每一次创作，都更有方向。</p>
+
+<p>
+  <a href="https://github.com/Wangsiqi510/manju-baokuan-pipeline/releases/latest"><img src="https://img.shields.io/badge/version-v1.0-d5263d" alt="version"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-2563eb" alt="platform">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-f59e0b" alt="license"></a>
+</p>
+
+<p>
+  <a href="https://aka.doubaocdn.com/s/ymfiRlU6No"><b>▶ 观看 40 秒产品宣传片</b></a>
+  &nbsp;｜&nbsp;
+  <a href="https://github.com/Wangsiqi510/manju-baokuan-pipeline/releases/latest"><b>⬇ 下载最新版</b></a>
+</p>
+
+<p>如果这个软件对你有帮助，欢迎点右上角 ⭐ <b>Star</b> 支持一下</p>
+
+</div>
+
+---
+
+一个本地运行的漫剧 / 短剧创作工作台：**找爆款 → 拆爆款 → 账号定位 → 写脚本 → 监测复盘**，把爆款拆解、选题定位和脚本文案流程放进一个 Windows 桌面软件。
+
+> 当前版本：**v1.0** ｜ 系统要求：**Windows 10 / 11（64 位）**
 > 本仓库只提供安装包、使用说明与许可协议，**不包含源代码**。
+
+## 界面预览
+
+| 流水线总览 | 找爆款（漫剧 / 城府） |
+| --- | --- |
+| <img src="https://aka.doubaocdn.com/s/oQ3NQSA3fb" alt="流水线总览" width="100%"> | <img src="https://aka.doubaocdn.com/s/5YermRgkyy" alt="找爆款" width="100%"> |
+| **拆爆款** | **账号定位** |
+| <img src="https://aka.doubaocdn.com/s/4aNrHCssV0" alt="拆爆款" width="100%"> | <img src="https://aka.doubaocdn.com/s/H6Zv2kUt4V" alt="账号定位" width="100%"> |
+
+## 能做什么
+
+- **流水线总览**：今日采集、入库、待拆解、进度阶段一屏看清，候选爆款集中管理。
+- **找爆款**：内置「漫剧」「城府」两个赛道的选题库，支持定位档案、对标账号、智能拓词、评分与改编线索。
+- **拆爆款**：真拆切镜 + 字幕 OCR + 剧情节奏曲线 + AI 深拆，提炼可复用的爆款因子。
+- **账号定位**：导入剧本或辅助资料，一键识别一句话定位、角色档案、创作规则，直接用于写脚本。
+- **写脚本**：结合定位与爆款结构生成原创脚本，分镜、台词、节奏一稿出。
+- **本地运行**：数据保存在本机；不内置任何密钥，AI 能力由你填入自己的 OpenAI 兼容接口。
 
 ## 下载与安装
 
-1. 到本仓库的 **Releases** 页面下载最新安装包：`漫剧爆款流水线-v1.0-分发版.zip`
+1. 到 **Releases** 页面下载最新安装包：`漫剧爆款流水线-v1.0-分发版.zip`
 2. 解压到任意文件夹（路径别太深，建议 `D:\漫剧爆款流水线`）
 3. 双击文件夹里的 `漫剧爆款流水线.exe` 即可使用，无需另外安装
 4. 首次启动约 10 秒（先加载页，再进主界面）属正常
-5. 详细操作见压缩包内的 `使用说明.txt`
+5. 详细操作见压缩包内的 `使用说明.txt`，或先看 [40 秒产品宣传片](https://aka.doubaocdn.com/s/ymfiRlU6No)
 
 ## 接外接模型（OpenAI 兼容接口）
 
@@ -51,3 +94,7 @@
 - Electron / Chromium：许可证文件随安装包附带（`LICENSES.chromium.html`、`LICENSE`）
 - Python 及开源依赖：各自保留其原始许可
 - FFmpeg（GPLv3，随安装包内置的独立可执行文件，来源：https://www.gyan.dev/ffmpeg/builds/）仅作为独立程序被调用
+
+## 支持项目
+
+如果这个软件对你有帮助，欢迎点一个 ⭐ **Star**，或分享给身边做短剧 / 漫剧的朋友。
