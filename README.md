@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://aka.doubaocdn.com/s/QRouuX9bIZ">
+<a href="https://aka.doubaocdn.com/s/Utfl47Zj4T">
   <img src="https://aka.doubaocdn.com/s/sUzzujw7Af" alt="漫剧爆款流水线 · VIRAL PIPELINE" width="880">
 </a>
 
@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://aka.doubaocdn.com/s/QRouuX9bIZ"><b>▶ 观看 33 秒产品宣传片</b></a>
+  <a href="https://aka.doubaocdn.com/s/Utfl47Zj4T"><b>▶ 观看 33 秒产品宣传片</b></a>
   &nbsp;｜&nbsp;
   <a href="https://github.com/Wangsiqi510/manju-baokuan-pipeline/releases/latest"><b>⬇ 下载最新版</b></a>
 </p>
@@ -54,7 +54,7 @@
 2. 双击安装包，按向导选择安装位置，完成后会自动创建桌面快捷方式
 3. 也可以解压 zip 到任意文件夹，双击里面的 `漫剧爆款流水线.exe` 使用
 4. 首次启动约 10 秒（先加载页，再进主界面）属正常
-5. 详细操作见安装目录里的 `使用说明.txt`，或先看 [33 秒产品宣传片](https://aka.doubaocdn.com/s/QRouuX9bIZ)
+5. 详细操作见安装目录里的 `使用说明.txt`，或先看 [33 秒产品宣传片](https://aka.doubaocdn.com/s/Utfl47Zj4T)
 6. 后续更新：打开「设置 → 更新 → 检查更新」（读取仓库里的 `latest.json`）；连不上 GitHub 时，点「复制下载链接」到浏览器打开 Releases 下载
 
 ## 接外接模型（OpenAI 兼容接口）
