@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://aka.doubaocdn.com/s/ymfiRlU6No">
-  <img src="https://aka.doubaocdn.com/s/GNbkwuApfA" alt="漫剧爆款流水线 · VIRAL PIPELINE" width="880">
+  <img src="https://aka.doubaocdn.com/s/sUzzujw7Af" alt="漫剧爆款流水线 · VIRAL PIPELINE" width="880">
 </a>
 
 <h1>漫剧爆款流水线 · VIRAL PIPELINE</h1>
@@ -93,7 +93,7 @@
 
 - Electron / Chromium：许可证文件随安装包附带（`LICENSES.chromium.html`、`LICENSE`）
 - Python 及开源依赖：各自保留其原始许可
-- FFmpeg（GPLv3，随安装包内置的独立可执行文件，来源：https://www.gyan.dev/ffmpeg/builds/）仅作为独立程序被调用
+- FFmpeg（GPLv3，随安装包内置的独立可执行文件，来源：<https://www.gyan.dev/ffmpeg/builds/>）仅作为独立程序被调用
 
 ## 支持项目
 
