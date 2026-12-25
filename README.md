@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://aka.doubaocdn.com/s/ymfiRlU6No">
+<a href="https://aka.doubaocdn.com/s/Utfl47Zj4T">
   <img src="https://aka.doubaocdn.com/s/sUzzujw7Af" alt="漫剧爆款流水线 · VIRAL PIPELINE" width="880">
 </a>
 
@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://aka.doubaocdn.com/s/ymfiRlU6No"><b>▶ 观看 40 秒产品宣传片</b></a>
+  <a href="https://aka.doubaocdn.com/s/Utfl47Zj4T"><b>▶ 观看 33 秒产品宣传片</b></a>
   &nbsp;｜&nbsp;
   <a href="https://github.com/Wangsiqi510/manju-baokuan-pipeline/releases/latest"><b>⬇ 下载最新版</b></a>
 </p>
@@ -54,7 +54,7 @@
 2. 解压到任意文件夹（路径别太深，建议 `D:\漫剧爆款流水线`）
 3. 双击文件夹里的 `漫剧爆款流水线.exe` 即可使用，无需另外安装
 4. 首次启动约 10 秒（先加载页，再进主界面）属正常
-5. 详细操作见压缩包内的 `使用说明.txt`，或先看 [40 秒产品宣传片](https://aka.doubaocdn.com/s/ymfiRlU6No)
+5. 详细操作见压缩包内的 `使用说明.txt`，或先看 [33 秒产品宣传片](https://aka.doubaocdn.com/s/Utfl47Zj4T)
 
 ## 接外接模型（OpenAI 兼容接口）
 
